@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+.claude/
+.firecrawl/
+
+# The film: only its own source. The kit, licensed audio and renders stay local.
+/film/*
+!/film/README.md
+!/film/CREDITS.md
+!/film/src/
+/film/src/*
+!/film/src/films.ts
+!/film/src/films/
+/film/src/films/*
+!/film/src/films/main/

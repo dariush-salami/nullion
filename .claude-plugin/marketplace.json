@@ -1,0 +1,12 @@
+{
+  "name": "nullion",
+  "description": "One plugin. It does nothing.",
+  "owner": { "name": "Nullion" },
+  "plugins": [
+    {
+      "name": "nullion",
+      "source": "./",
+      "description": "Agents that do nothing, autonomously. A working satire of AI launch pages."
+    }
+  ]
+}

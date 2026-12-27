@@ -1,0 +1,9 @@
+{
+  "name": "nullion",
+  "version": "0.0.0",
+  "description": "Agents that do nothing, autonomously. A working satire of AI launch pages.",
+  "homepage": "https://dariush-salami.github.io/nullion/",
+  "repository": "https://github.com/dariush-salami/nullion",
+  "license": "MIT",
+  "keywords": ["satire", "agents", "nothing"]
+}
