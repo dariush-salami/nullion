@@ -63,3 +63,9 @@ test('says so when it is asked for something impossible', () => {
   assert.equal(r.status, 2);
   assert.match(r.stderr, /needs a number/);
 });
+
+test('runs from a clone the way the README says', () => {
+  const clone = fileURLToPath(new URL('..', import.meta.url));
+  const r = JSON.parse(execFileSync(process.execPath, [clone, 'Close the quarter', '--json'], { encoding: 'utf8' }));
+  assert.equal(r.output, null);
+});

@@ -92,7 +92,7 @@ export function report(r) {
   ];
 }
 
-async function main() {
+export async function main() {
   let opts;
   try { opts = parse(process.argv.slice(2)); } catch (e) { console.error(e.message); process.exitCode = 2; return; }
   if (opts.version) return console.log(VERSION);

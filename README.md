@@ -16,7 +16,7 @@
 Nullion is the agentic platform that runs without errors, latency or output. Hand it any task. A swarm of 4 nullion agents plans the work, reviews the plan, reaches consensus and returns your task exactly as you left it.
 
 ```console
-$ npx github:dariush-salami/nullion "Reply to all 412 emails" --prove
+$ node nullion "Reply to all 412 emails" --prove
 
   Nullion  Reply to all 412 emails
 
@@ -72,7 +72,8 @@ npx skills add dariush-salami/nullion
 **Any terminal with Node 18 or newer**
 
 ```
-npx github:dariush-salami/nullion "Close the quarter" --prove
+git clone --depth 1 https://github.com/dariush-salami/nullion
+node nullion "Close the quarter" --prove
 ```
 
 Installing it is safe. The script has no dependencies, opens no connections, starts no processes and writes no files. The skill runs only when you call it by name, and it ends by offering to do the task for real.
